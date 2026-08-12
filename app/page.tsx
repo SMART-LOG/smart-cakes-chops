@@ -11,7 +11,7 @@ export default function Home() {
         <div className="mx-auto flex max-w-7xl items-center justify-between px-5 py-4">
           <a href="#home" aria-label="SMART Cakes & Chops">
             <img
-              src="/images/logo.png"
+              src="/images/logo.webp"
               alt="SMART Cakes & Chops"
               className="h-16 w-auto object-contain"
             />
@@ -96,7 +96,7 @@ export default function Home() {
 
             <div className="relative overflow-hidden rounded-[2.5rem] bg-pink-100 shadow-2xl">
               <img
-                src="/images/hero.png"
+                src="/images/hero.webp"
                 alt="SMART Cakes & Chops"
                 className="h-[430px] w-full object-cover md:h-[550px]"
               />
@@ -123,25 +123,25 @@ export default function Home() {
 
         <div className="mt-10 grid gap-5 sm:mt-12 sm:grid-cols-2 sm:gap-6 lg:grid-cols-4">
           <Product
-            image="/images/cake.png"
+            image="/images/cake.webp"
             name="Birthday Cakes"
             description="Beautiful cakes for birthdays and special celebrations."
           />
 
           <Product
-            image="/images/wedding-cake.png"
+            image="/images/wedding-cake.webp"
             name="Wedding Cakes"
             description="Elegant cakes designed for your memorable day."
           />
 
           <Product
-            image="/images/parfait.png"
+            image="/images/parfait.webp"
             name="Parfait"
             description="Delicious and refreshing parfait made with quality ingredients."
           />
 
           <Product
-            image="/images/chops.png"
+            image="/images/chops.webp"
             name="Small Chops"
             description="Freshly prepared small chops for parties and events."
           />
@@ -155,7 +155,7 @@ export default function Home() {
         <div className="mx-auto grid max-w-7xl items-center gap-8 px-5 py-14 sm:gap-10 sm:py-20 md:grid-cols-2">
           <div className="overflow-hidden rounded-[2rem] bg-pink-100 shadow-lg">
             <img
-              src="/images/about.png"
+              src="/images/about.webp"
               alt="SMART Cakes & Chops"
               className="h-[420px] w-full object-cover"
             />
@@ -199,7 +199,7 @@ export default function Home() {
         <div className="grid items-center gap-8 rounded-[2rem] bg-white p-5 shadow-xl sm:gap-10 sm:rounded-[2.5rem] sm:p-6 md:grid-cols-2 md:p-10">
           <div className="overflow-hidden rounded-[2rem] bg-pink-100">
             <img
-              src="/images/ceo.png"
+              src="/images/ceo.webp"
               alt="CEO of SMART Cakes & Chops"
               className="h-[420px] w-full object-cover"
             />
@@ -346,7 +346,7 @@ export default function Home() {
           <div className="flex flex-col justify-between gap-8 md:flex-row">
             <div>
               <img
-                src="/images/logo.png"
+                src="/images/logo.webp"
                 alt="SMART Cakes & Chops"
                 className="h-20 w-auto object-contain"
               />
